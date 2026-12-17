@@ -3,3 +3,79 @@
 
 /* Pensumoversikt, same farge- og typografisystem som INF142 */
 .inf-book{margin-top:2.5rem}.inf-chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.inf-chapter{padding:1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-radius:10px}.inf-chapter h4{font-size:1.1rem;line-height:1.3;margin:.1rem 0 .6rem}.inf-chapter p{margin:.4rem 0}.inf-chapter .source{font-size:.82rem;color:var(--muted)}@media(max-width:700px){.inf-chapter-grid{grid-template-columns:1fr}}
+
+
+/* Referansefunksjon for INF142 */
+.inf142-reference {
+  padding: 1rem 0 2rem;
+  border-top: 1px solid var(--line);
+}
+#inf142-citation-open,
+#inf142-citation-copy {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid #284f3c;
+  border-radius: 7px;
+  background: #284f3c;
+  color: white;
+  font: 700 14px var(--sans);
+  cursor: pointer;
+}
+#inf142-citation {
+  width: min(600px, calc(100% - 2rem));
+  max-height: 85vh;
+  padding: 0;
+  border: 1px solid #d7d2c4;
+  border-radius: 12px;
+  background: #fffdf7;
+  color: #202820;
+}
+#inf142-citation::backdrop {
+  background: rgb(0 0 0 / .6);
+}
+.inf142-citation-panel {
+  padding: 1.25rem;
+}
+.inf142-citation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #d7d2c4;
+}
+.inf142-citation-header h2 {
+  font-size: 1.35rem;
+}
+#inf142-citation-close {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid #777;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+#inf142-citation-text {
+  display: block;
+  width: 100%;
+  min-height: 125px;
+  margin: 1rem 0;
+  padding: .8rem;
+  border: 1px solid #aaa;
+  border-radius: 7px;
+  background: white;
+  color: #202820;
+  font: 15px/1.6 var(--sans);
+}
+.inf142-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+#inf142-citation :focus-visible,
+#inf142-citation-open:focus-visible {
+  outline: 3px solid #b16924;
+  outline-offset: 3px;
+}
