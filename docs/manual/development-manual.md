@@ -130,7 +130,9 @@ Automatisk oversyn over kjelde-/konfigurasjonsfiler. Korte SHA-256-prefiksar gje
 | `budsjett/index.html` | `.html` | `95690952975b` | AMF \| Budsjett og ressursoversikt |
 | `budsjett/styles.css` | `.css` | `78639b5b1345` | @media (min-width: 1500px), @media (max-width: 1120px), @media (max-width: 820px), @media (max-width: 560px), @media print |
 | `index.html` | `.html` | `9b5949835774` | INFBV — kompetansetrapp og fagportal \| Høgskulen i Volda |
-| `inf142/index.html` | `.html` | `389689ad2800` | INF142 Arbeidsliv og kommunikasjon i praksis \| INFBV |
+| `inf142/index.html` | `.html` | `1514d0259744` | INF142 Arbeidsliv og kommunikasjon i praksis \| INFBV |
+| `inf142/inf142-2027.css` | `.css` | `4de014666ddd` | @media (max-width:650px), @media (max-width:700px) |
+| `inf142/inf142-2027.js` | `.js` | `4b3598ba1b9d` | — |
 | `inf142/learning.css` | `.css` | `e7ba26362a5c` | @media (max-width:800px), @media (prefers-reduced-motion:reduce), @media (max-width: 800px) |
 | `inf142/learning.js` | `.js` | `54b0829f606d` | paths, tools, key, renderPaths, renderTools |
 | `inf142/portal-update.js` | `.js` | `ae7c267d06dd` | schedule, main, esc, scheduleSection, anchor, renderSchedule, project |
