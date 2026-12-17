@@ -18,7 +18,13 @@ Automatisk oversyn over kjelde-/konfigurasjonsfiler. Korte SHA-256-prefiksar gje
 | `budsjett/index.html` | `.html` | `95690952975b` | AMF \| Budsjett og ressursoversikt |
 | `budsjett/styles.css` | `.css` | `78639b5b1345` | @media (min-width: 1500px), @media (max-width: 1120px), @media (max-width: 820px), @media (max-width: 560px), @media print |
 | `index.html` | `.html` | `9b5949835774` | INFBV — kompetansetrapp og fagportal \| Høgskulen i Volda |
-| `inf142/index.html` | `.html` | `4b39d405f3e5` | INF142 Arbeidsliv og kommunikasjon i praksis \| INFBV |
+| `inf142/fulltekstar.css` | `.css` | `cb6f09e4f3cf` | @media (max-width:700px) |
+| `inf142/fulltekstar/index.html` | `.html` | `8dc6462badd7` | Fagtekstar \| INF142 |
+| `inf142/fulltekstar/kommunikasjon-i-organisasjonar/index.html` | `.html` | `fc99824e418c` | Internkommunikasjon: Frå informasjon til felles forståing \| INF142 |
+| `inf142/fulltekstar/organisering-og-styring/index.html` | `.html` | `b6beeaee1014` | Å organisere og styre eit studentprosjekt \| INF142 |
+| `inf142/fulltekstar/planlegging-og-endring/index.html` | `.html` | `4810dcd452e4` | Å planleggje, leie og evaluere internkommunikasjon \| INF142 |
+| `inf142/fulltekstar/prosjekt-som-laeringsform/index.html` | `.html` | `602cec35f7d0` | Prosjektarbeid som læringsform \| INF142 |
+| `inf142/index.html` | `.html` | `0950e609fd13` | INF142 Arbeidsliv og kommunikasjon i praksis \| INFBV |
 | `inf142/inf142-2027.css` | `.css` | `3cbaf357bbe9` | @media (max-width:650px), @media (max-width:700px) |
 | `inf142/inf142-2027.js` | `.js` | `4b3598ba1b9d` | — |
 | `inf142/learning.css` | `.css` | `e7ba26362a5c` | @media (max-width:800px), @media (prefers-reduced-motion:reduce), @media (max-width: 800px) |
