@@ -2206,3 +2206,32 @@ body main h3 {
 }
 
 /* END INFBV APA STYLE REFINEMENT */
+
+/* Balanced heading scale: hub and reading pages, December 2026. */
+body .hero h1 {
+  font-size: clamp(2.25rem, 3.5vw, 3.35rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.13 !important;
+}
+body .subhero h1,
+body .layout article h1,
+body .full-text-article h1,
+body .directory-main h1 {
+  font-size: clamp(2rem, 3.2vw, 2.7rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.18 !important;
+}
+body main h2,
+body .full-text-overview h2 {
+  font-size: clamp(1.7rem, 2.5vw, 2.25rem) !important;
+  font-weight: 650 !important;
+}
+body main h3,
+body .full-text-overview h3 {
+  font-size: clamp(1.3rem, 1.8vw, 1.6rem) !important;
+  font-weight: 650 !important;
+}
+/* Keep metadata, teaching labels and navigation at their existing scale. */
+@media (max-width: 48rem) {
+  body .hero h1 { font-size: clamp(2rem, 8vw, 2.65rem) !important; }
+}

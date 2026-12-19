@@ -12,10 +12,10 @@
     document.querySelector('link[rel="canonical"]')?.href ||
     window.location.href.split("#")[0].split("?")[0];
 
-  const year = 2027;
+  const year = 2026; // Dated from the documented page revision; check for later revisions.
   const reference =
     `Fuglseth, K. (${year}). ${pageTitle} [Learning resource]. ` +
-    `MMP311, Volda University College. ${canonicalUrl}`;
+    `Volda University College. ${canonicalUrl}`;
 
   const citationOutput =
     document.querySelector("#resource-citation-output");
@@ -28,8 +28,15 @@
 
   if (copyButton && citationOutput) {
     copyButton.addEventListener("click", async () => {
-      await navigator.clipboard.writeText(citationOutput.value);
-      copyButton.textContent = "Copied";
+      try {
+        if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
+        await navigator.clipboard.writeText(citationOutput.value);
+        copyButton.textContent = "Copied";
+      } catch {
+        citationOutput.focus();
+        citationOutput.select();
+        copyButton.textContent = "Select and copy the reference";
+      }
     });
   }
 
