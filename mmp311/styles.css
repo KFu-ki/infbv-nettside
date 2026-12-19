@@ -2207,31 +2207,21 @@ body main h3 {
 
 /* END INFBV APA STYLE REFINEMENT */
 
-/* Balanced heading scale: hub and reading pages, December 2026. */
-body .hero h1 {
-  font-size: clamp(2.25rem, 3.5vw, 3.35rem) !important;
-  font-weight: 600 !important;
-  line-height: 1.13 !important;
+
+/* Quiet, inline provenance instead of the three resource buttons on the hub. */
+.resource-information {
+  width: min(100% - 2rem, 72ch);
+  margin: 2rem auto;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--atlas-line);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: .84rem;
+  line-height: 1.55;
+  color: var(--atlas-muted);
 }
-body .subhero h1,
-body .layout article h1,
-body .full-text-article h1,
-body .directory-main h1 {
-  font-size: clamp(2rem, 3.2vw, 2.7rem) !important;
-  font-weight: 600 !important;
-  line-height: 1.18 !important;
-}
-body main h2,
-body .full-text-overview h2 {
-  font-size: clamp(1.7rem, 2.5vw, 2.25rem) !important;
-  font-weight: 650 !important;
-}
-body main h3,
-body .full-text-overview h3 {
-  font-size: clamp(1.3rem, 1.8vw, 1.6rem) !important;
-  font-weight: 650 !important;
-}
-/* Keep metadata, teaching labels and navigation at their existing scale. */
-@media (max-width: 48rem) {
-  body .hero h1 { font-size: clamp(2rem, 8vw, 2.65rem) !important; }
-}
+.resource-information h2 { font: 700 1rem/1.4 system-ui, sans-serif; margin: 0 0 1rem; }
+.resource-information h3 { font: 700 .88rem/1.4 system-ui, sans-serif; margin: 0 0 .4rem; }
+.resource-information p { margin: 0 0 .8rem; overflow-wrap: anywhere; }
+.resource-information__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.resource-information__note { font-size: .8rem; }
+@media (max-width: 42rem) { .resource-information__grid { grid-template-columns: 1fr; } }
